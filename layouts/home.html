@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="hero">
+  {{ $landscape := (resources.Get "mountain.png").Process "webp q89" }}
+  <img class="mountain" src="{{ $landscape.RelPermalink }}" width="{{ $landscape.Width }}" height="{{ $landscape.Height }}" fetchpriority="high" alt="">
+  <div class="wrap">
+    <h1>Huarui<span>.</span></h1>
+    <p>{{ site.Params.description }}</p>
+    <div class="social">
+      <a href="{{ site.Params.github }}" aria-label="GitHub" title="GitHub">{{ partial "icon" "github" }}</a>
+      <a href="/index.xml" aria-label="订阅 RSS" title="订阅 RSS">{{ partial "icon" "rss" }}</a>
+    </div>
+  </div>
+</section>
+<section class="wrap recent">
+  <div class="section-head"><h2>最新文章</h2><a href="/posts/">全部文章 {{ partial "icon" "arrow" }}</a></div>
+  {{ range first 8 (where site.RegularPages "Section" "posts") }}{{ partial "row" . }}{{ end }}
+</section>
+{{ end }}

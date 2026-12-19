@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}花蕊 · Huarui{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ .Description | default site.Params.description }}">
+<link rel="icon" type="image/svg+xml" href="/flower.svg">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="alternate" type="application/rss+xml" title="花蕊" href="/index.xml">
+<script>try{if(localStorage.theme==="dark")document.documentElement.dataset.theme="dark"}catch{}</script>
+{{ with resources.Get "style.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+{{ with resources.Get "blog.js" | minify | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}
+</head>
+<body>
+<header class="wrap">
+  <a href="/" class="brand"><img src="/flower.svg" alt="" width="32" height="32">花蕊</a>
+  <nav aria-label="主导航">
+    <a href="/" {{ if .IsHome }}aria-current="page"{{ end }}>首页</a>
+    <a href="/posts/" {{ if eq .Section "posts" }}aria-current="page"{{ end }}>归档</a>
+    <a href="/about/" {{ if eq .RelPermalink "/about/" }}aria-current="page"{{ end }}>关于</a>
+  </nav>
+  <div class="tools">
+    <button id="find" aria-label="搜索文章" title="搜索文章 (Ctrl K)">{{ partial "icon" "search" }}</button>
+    <button id="theme" aria-label="深色模式" title="切换明暗模式">{{ partial "icon" "moon" }}{{ partial "icon" "sun" }}</button>
+  </div>
+</header>
+<main>{{ block "main" . }}{{ end }}</main>
+<footer class="wrap">
+  <span>© {{ now.Year }} Huarui</span>
+  <a href="/index.xml">RSS {{ partial "icon" "rss" }}</a>
+</footer>
+<dialog aria-label="搜索文章">
+  <div class="query">{{ partial "icon" "search" }}<input type="search" autofocus placeholder="搜索标题或标签" aria-label="搜索标题或标签"><button aria-label="关闭搜索">{{ partial "icon" "close" }}</button></div>
+  <div id="matches">
+  {{ range where site.RegularPages "Section" "posts" }}
+  <a href="{{ .RelPermalink }}" data-tags="{{ delimit (.Params.tags | default slice) " " }}"><span>{{ .Title }}</span><time>{{ .Date.Format "2006.01.02" }}</time></a>
+  {{ end }}
+  <p hidden>没有找到相关文章</p>
+  </div>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{{ define "main" }}
+<section class="wrap inner">
+<h1>{{ .Title }}</h1>
+{{ range .RegularPages.GroupByDate "2006" }}
+<div class="section-head"><h2>{{ .Key }}</h2><small>{{ len .Pages }} 篇</small></div>
+{{ range .Pages }}{{ partial "row" . }}{{ end }}
+{{ end }}
+</section>
+{{ end }}

@@ -1,0 +1,19 @@
+baseURL = "https://54huarui.github.io/"
+title = "花蕊"
+languageCode = "zh-CN"
+defaultContentLanguage = "zh-cn"
+timeZone = "Asia/Hong_Kong"
+hasCJKLanguage = true
+disableKinds = ["taxonomy", "term"]
+enableRobotsTXT = true
+[params]
+  author = "Huarui"
+  description = "写代码，也写生活。"
+  github = "https://github.com/54huarui"
+[markup]
+  [markup.highlight]
+    style = "nord"
+  [markup.goldmark.renderer]
+    unsafe = false
+[services.rss]
+  limit = 30

@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="wrap inner">
+  {{ if eq .Section "posts" }}<a class="back" href="/posts/">{{ partial "icon" "back" }} 归档</a>{{ end }}
+  <h1>{{ .Title }}</h1>
+  {{ if eq .Section "posts" }}<div class="meta"><time>{{ .Date.Format "2006.01.02" }}</time>{{ with .Params.tags }} · {{ delimit . " / " }}{{ end }}</div>{{ end }}
+  <div class="body">{{ .Content }}</div>
+  {{ if eq .Section "posts" }}
+    <div class="adjacent">
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+    {{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+    </div>
+  {{ end }}
+</article>
+{{ end }}

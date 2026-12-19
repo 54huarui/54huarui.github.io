@@ -1,0 +1,11 @@
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{{ if eq . "rss" }}<circle cx="5" cy="19" r="1.7" fill="currentColor" stroke="none"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" stroke-width="2.3"/>
+{{ else if eq . "github" }}<path fill="currentColor" stroke="none" d="M12 .85a11.4 11.4 0 0 0-3.6 22.22c.57.1.78-.24.78-.55v-2.14c-3.17.69-3.84-1.35-3.84-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.03-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.01 1.74 2.67 1.24 3.32.95.11-.74.4-1.24.72-1.53-2.53-.29-5.19-1.27-5.19-5.64 0-1.24.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.17a10.88 10.88 0 0 1 5.73 0c2.18-1.48 3.13-1.17 3.13-1.17.62 1.57.23 2.73.12 3.02a4.4 4.4 0 0 1 1.16 3.06c0 4.38-2.66 5.34-5.2 5.63.41.36.77 1.05.77 2.12v3.15c0 .31.21.66.79.55A11.4 11.4 0 0 0 12 .85Z"/>
+{{ else if eq . "moon" }}<path d="M20.8 14.1A9 9 0 0 1 9.9 3.2 9 9 0 1 0 20.8 14.1Z"/>
+{{ else if eq . "sun" }}<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>
+{{ else if eq . "search" }}<circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/>
+{{ else if eq . "close" }}<path d="m6 6 12 12m0-12L6 18"/>
+{{ else if eq . "back" }}<path d="M20 12H4m7-7-7 7 7 7"/>
+{{ else if eq . "arrow" }}<path d="M4 12h16m-7-7 7 7-7 7"/>
+{{ else }}<path d="M5 19 19 5M6 5h13v13"/>
+{{ end }}</svg>

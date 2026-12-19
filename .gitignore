@@ -1,0 +1,8 @@
+.work/
+public/
+resources/
+.hugo_build.lock
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
