@@ -12,8 +12,10 @@
     </div>
   </div>
 </section>
+{{ with where site.RegularPages "Section" "posts" }}
 <section class="wrap recent">
   <div class="section-head"><h2>最新文章</h2><a href="/posts/">全部文章 {{ partial "icon" "arrow" }}</a></div>
-  {{ range first 8 (where site.RegularPages "Section" "posts") }}{{ partial "row" . }}{{ end }}
+  {{ range first 8 . }}{{ partial "row" . }}{{ end }}
 </section>
+{{ end }}
 {{ end }}

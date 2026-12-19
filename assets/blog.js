@@ -26,13 +26,13 @@ function openSearch() {
   dialog.showModal();
   query.focus();
 }
-document.querySelector('#find').onclick = openSearch;
+document.querySelector('#find')?.addEventListener('click', openSearch);
 dialog.querySelector('button').onclick = () => dialog.close();
 dialog.onclick = event => {
   if (event.target === dialog || event.target.closest('a')) dialog.close();
 };
 document.addEventListener('keydown', event => {
-  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+  if (results.length && (event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
     event.preventDefault();
     if (dialog.open) dialog.close();
     else openSearch();

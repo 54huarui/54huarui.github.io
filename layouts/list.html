@@ -4,6 +4,8 @@
 {{ range .RegularPages.GroupByDate "2006" }}
 <div class="section-head"><h2>{{ .Key }}</h2><small>{{ len .Pages }} 篇</small></div>
 {{ range .Pages }}{{ partial "row" . }}{{ end }}
+{{ else }}
+<p class="meta">暂无文章</p>
 {{ end }}
 </section>
 {{ end }}
