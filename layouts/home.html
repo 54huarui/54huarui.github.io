@@ -2,6 +2,7 @@
 <section class="hero">
   {{ $landscape := (resources.Get "mountain.png").Process "webp q89" }}
   <img class="mountain" src="{{ $landscape.RelPermalink }}" width="{{ $landscape.Width }}" height="{{ $landscape.Height }}" fetchpriority="high" alt="">
+  <img class="mountain moon" src="{{ $landscape.RelPermalink }}" width="{{ $landscape.Width }}" height="{{ $landscape.Height }}" alt="">
   <div class="wrap">
     <h1>Huarui<span>.</span></h1>
     <p>{{ site.Params.description }}</p>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>花蕊</title><link>https://54huarui.github.io/</link><description>Recent content on 花蕊</description><generator>Hugo</generator><language>zh-CN</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://54huarui.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>重启博客</title><link>https://54huarui.github.io/posts/restart/</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate><guid>https://54huarui.github.io/posts/restart/</guid><description>&lt;p&gt;博客搬到了 &lt;a href="https://54huarui.github.io/"&gt;54huarui.github.io&lt;/a&gt;。&lt;/p&gt;
-&lt;p&gt;这次给首页留了很多空白，放了一轮落日。往下翻，就能读到最近写的东西。&lt;/p&gt;
+&lt;p&gt;这次给首页留了很多空白，山间挂着一轮明月。往下翻，就能读到最近写的东西。&lt;/p&gt;
 &lt;p&gt;一段终于跑通的代码，一个折腾了半天才弄明白的问题，或是某天路上冒出来的念头，都可以单独写成一篇。&lt;/p&gt;</description></item><item><title>迷你 CLI 项目</title><link>https://54huarui.github.io/posts/huaruicli/</link><pubDate>Sun, 29 Mar 2026 00:00:00 +0800</pubDate><guid>https://54huarui.github.io/posts/huaruicli/</guid><description>&lt;h2 id="关于"&gt;关于&lt;/h2&gt;
 &lt;p&gt;用完龙虾之后感觉龙虾的很多东西都很冗余，用起来也不顺手。在没有代理的情况下使用openclaw非常坐牢。&lt;/p&gt;
 &lt;p&gt;然后就有了这个项目
